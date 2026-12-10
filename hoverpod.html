@@ -1,0 +1,207 @@
+<!--$sitebuilder version="2.9.0" extra="Java(1.8.0_211)" md5="f7a645ed40aaba0c7a788d6b4acf9eb1"$-->
+<!--$templateKey undetermined$-->
+<html>
+  <head>
+    <title>Flygende-Bil, Flybil, flyvende-bil, flyvendebil, svevebil, Hoverpod, Helikopter, Helicopter</title>
+    <meta name="generator" content="SiteBuilder/2.9.0/1.8.0_211">
+    <meta name="author" content="Frithjof Arngren">
+    <meta name="keywords" content="Flygende-Bil, Flybil, flyvende-bil, flyvendebil, svevebil, Hoverpod, flyingcar, flying-car, bil som flyr, flybil">
+    <!--$page size 1720, 6232$-->
+    <!--$page margin 8, 8, 8, 8$-->
+<!--$begin exclude$--><script src="sitebuilder/scripts/layers.js"></script>
+<!--$end exclude$--><!--$begin exclude$--><script>
+function randomSpeed(c) {
+  var result = random(10 * c.speed) / 100 + c.speed / 4;
+  return (result * c.direction);
+}    
+function randomYOffset(c) {
+  return c.baseYOffset + random(2 * c.randomYOffset + 1) - c.randomYOffset;
+}
+function updateFlyby(c) {
+  if (!c.flyby) {
+    setTimeout('updateFlyby(c' + c.uid + ')', c.updateInterval);
+    return;
+  }
+  for (var i = 0; i < c.imageCount; i++) {
+    var name = c.prefix + i;
+    setVisible(name, true);
+    c.xOffset[name] += c.xSpeed[name];
+    var x = getViewXOffset() + c.xOffset[name];
+    var y = getViewYOffset() + c.yAnchor * (getViewHeight() -1- c.imageHeight) / 2 + c.yOffset[name] * (c.yAnchor == 2 ? -1 : 1);
+    if (outOfBounds(c, x, y, c.imageWidth, c.imageHeight)) {
+    setVisible(name, false);
+    c.flyby = false;
+    setTimeout('c' +c.uid + '.flyby=true', c.minTime + random(c.randTime));
+    c.xSpeed[name] = randomSpeed(c);
+    if (c.xSpeed[name] < 0)		// going left
+      c.xOffset[name] = getViewXOffset() + getViewWidth() + c.xFudge - c.imageWidth;
+    else				// going right
+      c.xOffset[name] = getViewXOffset() - c.xFudge;
+      c.yOffset[name] = randomYOffset(c);
+    }
+    else
+      moveLayer(name, x, y);
+  }
+  setTimeout('updateFlyby(c' + c.uid + ')', c.updateInterval);
+}
+</script>
+<!--$end exclude$-->
+    <!--$fontFamily Times New Roman$-->
+    <!--$fontSize 16$-->
+    <style type="text/css"><!--
+      BODY {font-family:"Times New Roman"; font-size:16;margin:0px;padding:0px;}
+      P {font-family:"Times New Roman"; font-size:16;}
+      FORM {margin:0;padding:0;}
+    --></style>
+  </head>
+  <body bgcolor="#FFFFFF" text="#000000" link="#0000FF" vlink="#000099" topmargin="0" leftmargin="0">
+
+<!--$begin exclude$-->
+    <div id="root" style="position:absolute;width:1344px;height:5990px;">
+<!--$end exclude$-->
+      <div id="e0" style="position:absolute;left:12;top:256;width:459;height:697;"><span class="text"><b><font face="Arial" size="4"><span style="font-size:18px;line-height:22px;">Hoverpod </span></font></b><font face="Arial" size="2"><span style="font-size:14px;line-height:17px;">(SLSC)<br></span></font><font face="Arial" color="#0000FF" size="2"><span style="font-size:14px;line-height:17px;">Hoverpod'en &nbsp;svever 2 m over bakken og<br></span></font><font face="Arial" size="2"><span style="font-size:14px;line-height:17px;">leveres som en, eller tre personers fart&#195;&#184;y.<br>Svevingen skjer ved hjelp av et nytt Patentert system,<br>hvor rotorene og luftstr&#195;&#184;mmen p&#195;&#165; innsiden av skroget,<br>gir det unike l&#195;&#184;ftet.<br>L&#195;&#184;ft teknologien og 'flow vector skirt' prinsippet,<br>som omgir Hoverpod'en, er ogs&#195;&#165; innbefattet i Patenten.<br>Rotorene eller viftene som er montert vertikalt innvendig,<br>rundt skroget, suger luft ovenfra og presser det ned under fart&#195;&#184;yet.<br></span></font><font face="Arial" color="#0000FF" size="2"><span style="font-size:14px;line-height:17px;">Hoverpod'en kan lette og lande vertikalt</span></font><font face="Arial" size="2"><span style="font-size:14px;line-height:17px;">.<br>Den er 2,4 m i diameter (en-seter),<br>veier 200 kg og kan Fly 2 m over Vann (flyter) eller Land (All terrain).<br>Den svever like bra over sne, is, gress eller fjell.<br>Kan ta svinger med 1 G, og stoppe raskere enn en bil.<br>Styres ved hjelp av en Joy Stick, som gir 3D flygning og<br>muligheten til &#195;&#165; st&#195;&#165; stille og rotere rundt sin egen akse.<br></span></font><font face="Arial" color="#0000FF" size="2"><span style="font-size:14px;line-height:17px;">Da SLSC utnytter litt 'Groundeffekt' til &#195;&#165; fly 2 m over bakken,<br>trengs kun 3 sm&#195;&#165; motorer (Rotax. 30Hp x 3) til &#195;&#165; holde den svevende.<br></span></font><font face="Arial" size="2"><span style="font-size:14px;line-height:17px;">'Groundeffekt' er den mot-kraften som produseres,<br>n&#195;&#165;r luft blir presset ned mot bakken.<br>F&#195;&#184;rst over 2 m mister et sveve-fart&#195;&#184;y 'gleden' av 'Groundeffekten'.<br>Fart : 50 - 120 km/t langs bakken .<br>Rekevidde : ca. 500 km (60 km med elektromotorer. Er da lydl&#195;&#184;s).<br>Max fly-h&#195;&#184;yde : 3 meter over bakken (Opp til 3000 m. ).<br>Det er satt inn h&#195;&#184;ydem&#195;&#165;ler, s&#195;&#165; motoren begrenser l&#195;&#184;ftet,<br>ved 2 m h&#195;&#184;yde (uten dette ville den kunne fly 4000 m rett opp).<br>Materiale : Kevlar &amp; Carbonfiber.<br>Motorer : Rotax (3 x 30 Hp). 95 % Blyfri bensin ( Eller elektromotorer ).<br><br></span></font><a href="http://www.arngren.net/hoverpod-9.html"><font face="Arial" color="#0000FF" size="2"><span style="font-size:14px;line-height:17px;">Jeg har rettigheten til Hoverpod'en i Europa,<br></span></font></a><a href="http://www.arngren.net/hoverpod-9.html"><font face="Arial" color="#0000FF" size="2"><span style="font-size:14px;line-height:17px;">og s&#195;&#184;ker Partner(e) til del-Produksjon og<br></span></font></a><a href="http://www.arngren.net/hoverpod-9.html"><font face="Arial" color="#0000FF" size="2"><span style="font-size:14px;line-height:17px;">salg av SLSC i Europa.<br><br></span></font></a><font face="Arial" size="2"><span style="font-size:14px;line-height:17px;">Pris 1 seter : Ved foresp&#195;&#184;rsel</span></font><font face="Arial" color="#FFFFFF" size="2"><span style="font-size:14px;line-height:17px;">...</span></font><font face="Arial" color="#0000FF" size="2"><span style="font-size:12px;line-height:15px;"> ( Juni &nbsp;</span></font><a href="http://www.arngren.net/hoverpod-9.html"><font face="Arial" color="#0000FF" size="2"><span style="font-size:12px;line-height:15px;">2012</span></font></a><font face="Arial" color="#0000FF" size="2"><span style="font-size:12px;line-height:15px;"> )<br></span></font><font face="Arial" size="2"><span style="font-size:14px;line-height:17px;">Pris 3 seter : Ved foresp&#195;&#184;rsel</span></font><font face="Arial" color="#FFFFFF" size="2"><span style="font-size:14px;line-height:17px;">... </span></font><font face="Arial" color="#0000FF" size="2"><span style="font-size:12px;line-height:15px;">( </span></font><a href="http://www.arngren.net/hoverpod-9.html"><font face="Arial" color="#0000FF" size="2"><span style="font-size:12px;line-height:15px;">August 2014</span></font></a><font face="Arial" color="#0000FF" size="2"><span style="font-size:12px;line-height:15px;"> )<br soft></span></font></span>      </div>
+      <div id="e1" style="position:absolute;left:545;top:9;width:345;height:480;"><img src="Hoverpod-stort.jpg" width="345" height="480" alt=""></div>      <div id="e2" style="position:absolute;left:692;top:281;width:240;height:117;"><img src="Hoverpod-m.lite.jpg" width="240" height="117" alt=""></div>      <div id="e3" style="position:absolute;left:674;top:1177;width:347;height:237;"><!--$img %ImageAssetImpl:/Hoverpod.hoverfly_surflifesaving_wfloatring.jpg$--><img src="sitebuilder/images/Hoverpod.hoverfly_surflifesaving_wfloatring-347x237.jpg" width="347" height="237" alt=""></div>      <div id="e4" style="position:absolute;left:670;top:9;width:179;height:31;"><span class="text"><a href="http://www.arngren.net"><b><font face="Arial" color="#006600" size="4"><span style="font-size:18px;line-height:22px;">www.ARNGREN.net<br soft></span></font></b></a></span>      </div>
+      <div id="e5" style="position:absolute;left:581;top:114;width:240;height:22;">
+        <table border="0" cellspacing="0" cellpadding="0" width="240">
+          <tr>
+            <td nowrap height="22" valign="top" bgcolor="#FFFFFF"><span class="text"><font color="#FFFFFF" size="2"><span style="font-size:14px;line-height:17px;">.<br soft></span></font></span></td>
+          </tr>
+        </table>
+      </div>
+      <div id="e6" style="position:absolute;left:546;top:251;width:270;height:22;">
+        <table border="0" cellspacing="0" cellpadding="0" width="270">
+          <tr>
+            <td nowrap height="22" valign="top" bgcolor="#FFFFFF"><span class="text"><font color="#FFFFFF" size="2"><span style="font-size:14px;line-height:17px;">.<br soft></span></font></span></td>
+          </tr>
+        </table>
+      </div>
+      <div id="e7" style="position:absolute;left:762;top:61;width:96;height:47;"><img src="Hoverpod-minst.jpg" width="96" height="47" alt=""></div>      <div id="e8" style="position:absolute;left:718;top:45;width:180;height:18;">
+        <table border="0" cellspacing="0" cellpadding="0" width="180">
+          <tr>
+            <td nowrap height="18" valign="top" bgcolor="#FFFFFF"><span class="text"><font color="#FFFFFF" size="2"><span style="font-size:12px;line-height:14px;">.<br soft></span></font></span></td>
+          </tr>
+        </table>
+      </div>
+      <div id="e9" style="position:absolute;left:705;top:265;width:240;height:22;">
+        <table border="0" cellspacing="0" cellpadding="0" width="240">
+          <tr>
+            <td nowrap height="22" valign="top" bgcolor="#FFFFFF"><span class="text"><font color="#FFFFFF" size="2"><span style="font-size:14px;line-height:17px;">.<br soft></span></font></span></td>
+          </tr>
+        </table>
+      </div>
+      <div id="e10" style="position:absolute;left:474;top:470;width:369;height:22;">
+        <table border="0" cellspacing="0" cellpadding="0" width="369">
+          <tr>
+            <td nowrap height="22" valign="top" bgcolor="#FFFFFF"><span class="text"><font color="#FFFFFF" size="2"><span style="font-size:14px;line-height:17px;">.<br soft></span></font></span></td>
+          </tr>
+        </table>
+      </div>
+      <div id="e11" style="position:absolute;left:267;top:1730;width:116;height:19;"><span class="text"><a href="http://www.arngren.net"><b><font face="Arial" color="#006600" size="2"><span style="font-size:12px;line-height:15px;">www.ARNGREN.net<br soft></span></font></b></a></span>      </div>
+      <div id="e12" style="position:absolute;left:9;top:1708;width:41;height:19;"><span class="text"><a href="http://www.arngren.net"><font face="Arial" size="2"><span style="font-size:12px;line-height:15px;">Home<br soft></span></font></a></span>      </div>
+      <div id="e13" style="position:absolute;left:13;top:889;width:238;height:303;"><span class="text"><font face="Arial" size="2"><span style="font-size:14px;line-height:17px;">Hilsen<br><br>Frithjof Arngren<br></span></font><font face="Arial" size="2"><span style="font-size:12px;line-height:15px;"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;siv.ing.<br>Arngren Sky Commuter AS,<br>Sondreveien 3K,<br>0378 Oslo,<br>Norway.<br><br>Small &nbsp;e-mail : </span></font><a href="mailto:frithjof@arngren.net"><font face="Arial" color="#006600" size="2"><span style="font-size:12px;line-height:15px;">frithjof@arngren.net<br></span></font></a><font face="Arial" size="2"><span style="font-size:12px;line-height:15px;">Large e-mail &nbsp;: </span></font><a href="mailto:frithjof.arngren@c2i.net"><font face="Arial" color="#006600" size="2"><span style="font-size:12px;line-height:15px;">frithjof.arngren@c2i.net<br></span></font></a><font face="Arial" size="2"><span style="font-size:12px;line-height:15px;">Tel. &nbsp;&nbsp;&nbsp;&nbsp;: +47- 22149166<br>Fax. &nbsp;&nbsp;&nbsp;: +47- 22148237<br>Mobil &nbsp;: +47- 92060873<br>Skype : </span></font><b><font face="Arial" size="2"><span style="font-size:12px;line-height:15px;">frithjof. arngren<br></span></font></b><font face="Arial" size="2"><span style="font-size:12px;line-height:15px;">Web &nbsp;&nbsp;: </span></font><a href="http://www.arngren.net"><font face="Arial" color="#006600" size="2"><span style="font-size:12px;line-height:15px;">www.arngren.net<br></span></font></a><font face="Arial" size="2"><span style="font-size:12px;line-height:15px;">Web &nbsp;&nbsp;: </span></font><a href="http://www.arngren.no"><font face="Arial" color="#006600" size="2"><span style="font-size:12px;line-height:15px;">www.arngren.no<br></span></font></a><font face="Arial" size="2"><span style="font-size:12px;line-height:15px;">Web &nbsp;&nbsp;: </span></font><a href="http://www.moller.com"><font face="Arial" color="#660000" size="2"><span style="font-size:12px;line-height:15px;">www.moller.com<br soft></span></font></a></span>      </div>
+      <div id="e14" style="position:absolute;left:9;top:1200;width:640;height:427;"><img src="Hoverpod-app_surf_full.jpg" width="640" height="427" alt=""></div>      <div id="e15" style="position:absolute;left:469;top:414;width:480;height:235;"><img src="Hoverpod-m.stort.jpg" width="480" height="235" alt=""></div>      <div id="e16" style="position:absolute;left:468;top:407;width:554;height:19;">
+        <table border="0" cellspacing="0" cellpadding="0" width="554">
+          <tr>
+            <td nowrap height="19" valign="top" bgcolor="#FFFFFF"><span class="text"><font color="#FFFFFF" size="2"><span style="font-size:14px;line-height:17px;">.<br soft></span></font></span></td>
+          </tr>
+        </table>
+      </div>
+      <div id="e17" style="position:absolute;left:940;top:9;width:382;height:243;"><a href="http://www.arngren.net/hoverpod-4.html"><!--$img %ImageAssetImpl:/Hoverpod-app_surf_full.jpg$--><img src="sitebuilder/images/Hoverpod-app_surf_full-382x243.jpg" width="382" height="243" border="0" alt=""></a></div>      <div id="e18" style="position:absolute;left:401;top:200;width:56;height:19;"><span class="text"><font face="Arial" size="2"><span style="font-size:12px;line-height:15px;">Hoverpod<br soft></span></font></span>      </div>
+      <div id="e19" style="position:absolute;left:248;top:975;width:200;height:133;"><a href="http://www.arngren.net/hoverpod-6.html"><img src="Hoverpod-app_island_thum.jpg" width="200" height="133" border="0" alt=""></a></div>      <div id="e20" style="position:absolute;left:923;top:1463;width:200;height:133;"><a href="http://hoverpod-5"><img src="Hoverpod-cop_thum.jpg" width="200" height="133" border="0" alt=""></a></div>      <div id="e21" style="position:absolute;left:9;top:1770;width:770;height:210;"><img src="Hoverpod-menu_applications.jpg" width="770" height="210" alt=""></div>      <div id="e22" style="position:absolute;left:9;top:2321;width:770;height:210;"><img src="Hoverpod-menu_mechanical.jpg" width="770" height="210" alt=""></div>      <div id="e23" style="position:absolute;left:306;top:2547;width:116;height:19;"><span class="text"><a href="http://www.arngren.net"><b><font face="Arial" color="#006600" size="2"><span style="font-size:12px;line-height:15px;">www.ARNGREN.net<br soft></span></font></b></a></span>      </div>
+      <div id="e24" style="position:absolute;left:9;top:2533;width:41;height:19;"><span class="text"><a href="http://www.arngren.net"><font face="Arial" size="2"><span style="font-size:12px;line-height:15px;">Home<br soft></span></font></a></span>      </div>
+      <div id="e25" style="position:absolute;left:396;top:228;width:32;height:16;"><span class="text"><a href="http://www.arngren.net/hoverpod-4.html"><font face="Arial" size="2"><span style="font-size:12px;line-height:15px;">Klikk<br soft></span></font></a></span>      </div>
+      <div id="e26" style="position:absolute;left:1005;top:1597;width:32;height:16;"><span class="text"><a href="http://www.arngren.net/hoverpod-5.html"><font face="Arial" size="2"><span style="font-size:12px;line-height:15px;">Klikk<br soft></span></font></a></span>      </div>
+      <div id="e27" style="position:absolute;left:328;top:1109;width:32;height:16;"><span class="text"><a href="http://www.arngren.net/hoverpod-6.html"><font face="Arial" size="2"><span style="font-size:12px;line-height:15px;">Klikk<br soft></span></font></a></span>      </div>
+      <div id="e28" style="position:absolute;left:673;top:1463;width:200;height:133;"><a href="http://www.arngren.net/hoverpod-7.html"><img src="Hoverpod-future2_thum.jpg" width="200" height="133" border="0" alt=""></a></div>      <div id="e29" style="position:absolute;left:9;top:2067;width:770;height:210;"><img src="Hoverpod-menu_innovation.jpg" width="770" height="210" alt=""></div>      <div id="e30" style="position:absolute;left:606;top:2060;width:180;height:18;">
+        <table border="0" cellspacing="0" cellpadding="0" width="180">
+          <tr>
+            <td nowrap height="18" valign="top" bgcolor="#FFFFFF"><span class="text"><font color="#FFFFFF" size="2"><span style="font-size:12px;line-height:14px;">.<br soft></span></font></span></td>
+          </tr>
+        </table>
+      </div>
+      <div id="e31" style="position:absolute;left:9;top:2056;width:142;height:18;">
+        <table border="0" cellspacing="0" cellpadding="0" width="142">
+          <tr>
+            <td nowrap height="18" valign="top" bgcolor="#FFFFFF"><span class="text"><font color="#FFFFFF" size="2"><span style="font-size:12px;line-height:14px;">.<br soft></span></font></span></td>
+          </tr>
+        </table>
+      </div>
+      <div id="e32" style="position:absolute;left:593;top:2017;width:200;height:130;"><a href="http://www.arngren.net/hoverpod-8.html"><img src="hoverpod_thum.gif" width="200" height="130" border="0" alt=""></a></div>      <div id="e33" style="position:absolute;left:750;top:1598;width:32;height:16;"><span class="text"><a href="http://www.arngren.net/hoverpod-7.html"><font face="Arial" size="2"><span style="font-size:12px;line-height:15px;">Klikk<br soft></span></font></a></span>      </div>
+      <div id="e34" style="position:absolute;left:753;top:2151;width:32;height:16;"><span class="text"><a href="http://www.arngren.net/hoverpod-8.html"><font face="Arial" size="2"><span style="font-size:12px;line-height:15px;">Klikk<br soft></span></font></a></span>      </div>
+      <div id="e35" style="position:absolute;left:1013;top:1124;width:32;height:16;"><span class="text"><a href="http://www.arngren.net/hoverpod-1.html"><font face="Arial" size="2"><span style="font-size:12px;line-height:15px;">Klikk<br soft></span></font></a></span>      </div>
+      <div id="e36" style="position:absolute;left:12;top:3372;width:1113;height:171;"><span class="text"><b><font face="Arial" color="#0000FF" size="2"><span style="font-size:14px;line-height:17px;">Technology<br></span></font></b><font face="Arial" size="2"><span style="font-size:14px;line-height:17px;">We have developed a unique aerodynamic lifting process, and with it, an entirely new type of aerial craft called the CAV, or Compact Aerial Vehicle. We are now working on two <br soft>CAV applications, the Hoverpod and the Mupod, using the latest technology in areas such as composites, flight control, and computational fluid dynamics, or CFD.<br></span></font><font face="Arial" color="#0000FF" size="2"><span style="font-size:14px;line-height:17px;">Innovation .<br>A Revolutionary Lifting Process<br></span></font><font face="Arial" size="2"><span style="font-size:14px;line-height:17px;">We have overcome the key challenge of generating lift within a small vehicle envelope by employing a novel rotor fan and a unique combination of lifting surfaces.<br>Unlike conventional fans which draw air from one side to the other, These centrifugal fan moves air radially from the center to its outside. Lift is generated as the radial flow from <br soft>the fan is directed downward by the skirt.<br>The skirt refers to the airtight flexible membrane which wraps circularly around the body of the craft and is located downstream of the rotor.<br soft></span></font></span>      </div>
+      <div id="e37" style="position:absolute;left:9;top:3555;width:499;height:326;"><img src="HOVERPOD.Final_tech.gif" width="499" height="326" alt=""></div>      <div id="e38" style="position:absolute;left:13;top:3885;width:1098;height:507;"><span class="text"><font face="Arial" color="#0000FF" size="2"><span style="font-size:14px;line-height:17px;">Rotor :<br></span></font><font face="Arial" size="2"><span style="font-size:14px;line-height:17px;">The CAV rotor is a cylindrical drum (or centrifugal) fan which rotates about the central vertical axis of the craft.<br></span></font><font face="Arial" color="#0000FF" size="2"><span style="font-size:14px;line-height:17px;">Airflow :<br></span></font><font face="Arial" size="2"><span style="font-size:14px;line-height:17px;">As the drum fan rotates it pumps air radially through its blades. The air is drawn into the intake duct and is then accelerated as it passes through the fan.<br>It is then directed downward by the skirt creating lift.<br></span></font><font face="Arial" color="#0000FF" size="2"><span style="font-size:14px;line-height:17px;">High Pressure :<br></span></font><font face="Arial" size="2"><span style="font-size:14px;line-height:17px;">High pressure regions form as a result of the air being accelerated through the ducts by the rotating drum fan.<br>These regions of higher pressure act on specific surfaces of the craft producing lifting forces.<br></span></font><font face="Arial" color="#0000FF" size="2"><span style="font-size:14px;line-height:17px;">Overall lift :<br></span></font><font face="Arial" size="2"><span style="font-size:14px;line-height:17px;">The overall lifting force is a result of summing together all of the lifting forces.<br></span></font><font face="Arial" color="#0000FF" size="2"><span style="font-size:14px;line-height:17px;">Why a Centrifugal Fan ?<br></span></font><font face="Arial" size="2"><span style="font-size:14px;line-height:17px;">The use of a centrifugal fan to produce vertical lift is the central concept of these advanced lifting technology.<br>This is primarily because it allows the creation of an extremely compact craft which has VTOL capabilities and high lifting efficiencies.<br>In order to understand why this is possible, first it is necessary to examine the aerodynamics of an ordinary helicopter rotor blade.<br>Helicopter blades are axial and therefore the rotational velocity of the blade varies along its length, reaching a maximum at the blade tip.<br>Since lift is proportional to velocity squared only the outer section of the blade is travelling with enough velocity to produce significant lift.<br>This results in a small outer portion of the blade producing the majority of the lift and, consequently, longer blades are required to achieve the desired flight performance.<br>Unlike a helicopter rotor blade, the centrifugal Hoverpod rotor locates the entire span of the blades at the same maximum radius from the rotational axis.<br>Hence, each blade is travelling through the air with the same rotational velocity for any given rotor RPM.<br>This allows us to design a simple two dimensional blade geometry that will achieve maximum efficiency along its entire length.<br>Moreover, each blade is now travelling at the maximum velocity possible at that RPM and radius of rotation.<br>Hence, every blade has the maximum possible energy to perform work on the air and consequently produce lift.<br></span></font><font face="Arial" color="#0000FF" size="2"><span style="font-size:14px;line-height:17px;">Unique Control Techniques.<br></span></font><font face="Arial" size="2"><span style="font-size:14px;line-height:17px;">The skirt is a flow vectoring nozzle that can generate high levels of control power.<br>This skirt accesses the entire moving air stream, so by simply controlling the movement of the skirt,<br>we can develop very desirable response characteristics both in translation and rotation.<br soft></span></font></span>      </div>
+      <div id="e39" style="position:absolute;left:14;top:4395;width:499;height:253;"><img src="HOVERPOD.FlowVectoring2_1.gif" width="499" height="253" alt=""></div>      <div id="e40" style="position:absolute;left:13;top:4652;width:767;height:190;"><span class="text"><font face="Arial" color="#0000FF" size="2"><span style="font-size:14px;line-height:17px;">Safety Focused Design<br></span></font><font face="Arial" size="2"><span style="font-size:14px;line-height:17px;">The blades of the hubless fan move at relatively low speeds, and are enlcosed by the skirt.<br>This eliminates the danger of high-speed, exposed blades that feature on helicopters and propeller planes.<br>Furthermore, should a blade ever break for some reason, the broken blade will not penetrate the skirt<br>since it is extremely light and will be moving relatively slowly.<br>The lack of exposed blades means that safe operation near objects such as buildings and trees becomes possible.<br>The structure of these Hoverpod incorporates a safety cell which has significant radial strength and maximizes<br>the amount of energy that can be absorbed in a crash prior to any structure intruding into the central compartment.<br>We have focussed initial development on a vehicle which is height controlled to approximately 1.5 m to maximize safety,<br>but retains multi-terrain capability and the sensation of free flight.<br soft></span></font></span>      </div>
+      <div id="e41" style="position:absolute;left:104;top:3346;width:116;height:19;"><span class="text"><a href="http://www.arngren.net"><b><font face="Arial" color="#006600" size="2"><span style="font-size:12px;line-height:15px;">www.ARNGREN.net<br soft></span></font></b></a></span>      </div>
+      <div id="e42" style="position:absolute;left:9;top:3341;width:41;height:19;"><span class="text"><a href="http://www.arngren.net"><font face="Arial" size="2"><span style="font-size:12px;line-height:15px;">Home<br soft></span></font></a></span>      </div>
+      <div id="e43" style="position:absolute;left:806;top:4847;width:530;height:323;"><a href="http://www.tudelft.nl/live/pagina.jsp?id=96dc8a54-b889-4296-8e6b-3f1e96058b5f"><img src="FLY-UFO.pagina.jpg" width="530" height="323" border="0" alt=""></a></div>      <div id="e44" style="position:absolute;left:995;top:4646;width:264;height:161;"><a href="http://www.tudelft.nl/live/pagina.jsp?id=96dc8a54-b889-4296-8e6b-3f1e96058b5f"><!--$img %ImageAssetImpl:/FLY-UFO.pagina.jpg$--><img src="sitebuilder/images/FLY-UFO.pagina-264x161.jpg" width="264" height="161" border="0" alt=""></a></div>      <div id="e45" style="position:absolute;left:9;top:17;width:480;height:235;"><img src="Hoverpod-m.stort.jpg" width="480" height="235" alt=""></div>      <div id="e46" style="position:absolute;left:9;top:9;width:554;height:19;">
+        <table border="0" cellspacing="0" cellpadding="0" width="554">
+          <tr>
+            <td nowrap height="19" valign="top" bgcolor="#FFFFFF"><span class="text"><font color="#FFFFFF" size="2"><span style="font-size:14px;line-height:17px;">.<br soft></span></font></span></td>
+          </tr>
+        </table>
+      </div>
+      <div id="e47" style="position:absolute;left:446;top:9;width:200;height:133;"><a href="http://www.arngren.net/hoverpod-4.html"><img src="Hoverpod-app_surf_thum.jpg" width="200" height="133" border="0" alt=""></a></div>      <div id="e48" style="position:absolute;left:9;top:2598;width:640;height:427;"><img src="Hoverpod-app_surf_full.jpg" width="640" height="427" alt=""></div>      <div id="e49" style="position:absolute;left:11;top:3094;width:480;height:235;"><img src="Hoverpod-m.stort.jpg" width="480" height="235" alt=""></div>      <div id="e50" style="position:absolute;left:9;top:3087;width:554;height:19;">
+        <table border="0" cellspacing="0" cellpadding="0" width="554">
+          <tr>
+            <td nowrap height="19" valign="top" bgcolor="#FFFFFF"><span class="text"><font color="#FFFFFF" size="2"><span style="font-size:14px;line-height:17px;">.<br soft></span></font></span></td>
+          </tr>
+        </table>
+      </div>
+      <div id="e51" style="position:absolute;left:861;top:9;width:75;height:21;"><div style="width:75px;height:21px;overflow:auto;"><!--$begin html$--><IMG SRC=http://visit.webhosting.yahoo.com/counter.gif ALT="Counter"><!--$end html$--></div>
+      </div>
+      <div id="e52" style="position:absolute;left:10;top:4843;width:713;height:488;"><img src="HOVERPOD-13-08.jpg" width="713" height="488" alt=""></div>      <div id="e53" style="position:absolute;left:9;top:5846;width:41;height:19;"><span class="text"><a href="http://www.arngren.net"><font face="Arial" size="2"><span style="font-size:12px;line-height:15px;">Home<br soft></span></font></a></span>      </div>
+      <div id="e54" style="position:absolute;left:307;top:5873;width:151;height:19;"><span class="text"><a href="http://www.arngren.net"><b><font face="Arial" color="#006600" size="2"><span style="font-size:14px;line-height:17px;">www.ARNGREN.net<br soft></span></font></b></a></span>      </div>
+      <div id="e55" style="position:absolute;left:9;top:5912;width:18;height:15;"><span class="text"><a href="http://www.arngren.net/h2"><font face="Arial" color="#FF0000" size="1"><span style="font-size:10px;line-height:13px;">D<br soft></span></font></a></span>      </div>
+      <div id="e56" style="position:absolute;left:9;top:5960;width:13;height:22;"><span class="text"><a href="http://www.entecho.com.au/"><span style="font-size:16px;line-height:19px;">e<br soft></span></a></span>      </div>
+      <div id="e57" style="position:absolute;left:723;top:2546;width:300;height:261;"><img src="HOVERPODEN.mu_prototype.jpg" width="300" height="261" alt=""></div>      <div id="e58" style="position:absolute;left:730;top:2833;width:300;height:276;"><img src="HOVERPODEN.54_trans.jpg" width="300" height="276" alt=""></div>      <div id="e59" style="position:absolute;left:864;top:2013;width:300;height:417;"><img src="HOVERPODEN.MechanicsExplodeView4.jpg" width="300" height="417" alt=""></div>      <div id="e60" style="position:absolute;left:545;top:3126;width:300;height:228;"><img src="HOVERPODEN.PCAV_iso.jpg" width="300" height="228" alt=""></div>      <div id="e61" style="position:absolute;left:9;top:5932;width:14;height:22;"><span class="text"><a href="http://www.arngren.net/hoverpod-10.html"><font face="Arial" size="2"><span style="font-size:14px;line-height:17px;">p<br soft></span></font></a></span>      </div>
+      <div id="e62" style="position:absolute;left:9;top:5362;width:715;height:478;"><img src="Frithjof-Hoverpod.gif" width="715" height="478" alt=""></div>      <div id="e63" style="position:absolute;left:562;top:3530;width:521;height:358;"><img src="Frithjof-Hoverpod.gif" width="521" height="358" alt=""></div>      <div id="e64" style="position:absolute;left:468;top:672;width:708;height:478;"><img src="Frithjof-Hoverpod.gif" width="708" height="478" alt=""></div>      <div id="e65" style="position:absolute;left:966;top:278;width:359;height:273;"><a href="http://www.arngren.net/hoverpod-1.html"><!--$img %ImageAssetImpl:/Hoverpod_tiled.jpg$--><img src="sitebuilder/images/Hoverpod_tiled-359x273.jpg" width="359" height="273" border="0" alt=""></a></div>      <div id="e66" style="position:absolute;left:816;top:5608;width:81;height:22;"><span class="text"><a href="http://www.arngren.net/hoverpod-10.html"><font face="Arial" size="2"><span style="font-size:14px;line-height:17px;">Flere bilder<br soft></span></font></a></span>      </div>
+      <div id="e67" style="position:absolute;left:537;top:4512;width:81;height:22;"><span class="text"><a href="http://www.arngren.net/hoverpod-10.html"><font face="Arial" size="2"><span style="font-size:14px;line-height:17px;">Flere bilder<br soft></span></font></a></span>      </div>
+      <div id="e68" style="position:absolute;left:872;top:3226;width:81;height:22;"><span class="text"><a href="http://www.arngren.net/hoverpod-10.html"><font face="Arial" size="2"><span style="font-size:14px;line-height:17px;">Flere bilder<br soft></span></font></a></span>      </div>
+      <div id="e69" style="position:absolute;left:519;top:339;width:81;height:22;"><span class="text"><a href="http://www.arngren.net/hoverpod-10.html"><font face="Arial" size="2"><span style="font-size:14px;line-height:17px;">Flere bilder<br soft></span></font></a></span>      </div>
+      <div id="e70" style="position:absolute;left:305;top:1143;width:81;height:22;"><span class="text"><a href="http://www.arngren.net/hoverpod-10.html"><font face="Arial" size="2"><span style="font-size:14px;line-height:17px;">Flere bilder<br soft></span></font></a></span>      </div>
+<!--$begin exclude$-->
+    </div>
+<!--$end exclude$-->
+<!--$addOn imageCount=1
+image=/hoverpod_thum.gif
+delay=18000
+image.type=1
+offset=50
+addOn=resource\:/resources/addons/flyBy/flyBy.addon
+yAnchor=0
+offsetVariance=50
+publish.local=false
+speed=4
+direction=1
+$--><!--$begin exclude$--><script>
+if (layerSupport()) {
+c0 = new config();
+c0.uid = 0;
+c0.prefix         = "y_flyby0";
+c0.image          = "hoverpod_thum.gif";
+c0.imageCount     = 1
+c0.imageWidth     = 200;
+c0.imageHeight    = 130;
+c0.yAnchor        = 0;
+c0.xSpeed         = new Array();
+c0.speed          = 4
+c0.direction      = 1;
+c0.minTime        = 18000 / 3;
+c0.randTime       = 2 * 18000 / 3;
+c0.xOffset        = new Array();
+c0.yOffset        = new Array();
+c0.flyby             = true;
+c0.baseYOffset    = 50;
+c0.randomYOffset  = 50;
+for (var i = 0; i < c0.imageCount; i++) {
+  var name = c0.prefix + i;
+  c0.xOffset[name] = -c0.xFudge + random(getViewWidth() + c0.xFudge);
+  c0.yOffset[name] = randomYOffset(c0);
+  c0.xSpeed[name]  = randomSpeed(c0);
+  writeImage(c0.image, c0.prefix + i, -1000, -1000);
+}
+setTimeout('updateFlyby(c0)', c0.updateInterval);  
+}
+</script><!--$end exclude$-->  </body>
+</html>
